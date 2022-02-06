@@ -1,1 +1,1 @@
-- [[Layout|Layout]]
+- [[Page layout|Page layout]]
