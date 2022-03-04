@@ -1,2 +1,3 @@
 - [[よくある質問 (ソフトウェアエンジニアでない人向け)|よくある質問 (ソフトウェアエンジニアでない人向け)]]
 - [[Page layout|Page layout]]
+- [[How to deploy easy notion blog to Google Cloud Run|How to deploy easy notion blog to Google Cloud Run]]
