@@ -5,6 +5,7 @@
 ## ソフトウェアエンジニアでない人向け / For Non Software Engineers
 
 - [[よくある質問 (ソフトウェアエンジニアでない人向け)|よくある質問 (ソフトウェアエンジニアでない人向け)]]
+- [[easy notion blogの機能追加を自分のリポジトリに取り込む方法|easy notion blogの機能追加を自分のリポジトリに取り込む方法]]
 
 ## ソフトウェアエンジニア向け / For Software Engineers
 
