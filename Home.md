@@ -7,6 +7,10 @@
 - [[よくある質問 (ソフトウェアエンジニアでない人向け)|よくある質問 (ソフトウェアエンジニアでない人向け)]]
 - [[easy notion blogの機能追加を自分のリポジトリに取り込む方法|easy notion blogの機能追加を自分のリポジトリに取り込む方法]]
 
+### チュートリアル
+
+1. [[easy notion blogのタイトルを変更する|easy notion blogのタイトルを変更する]]
+
 ## ソフトウェアエンジニア向け / For Software Engineers
 
 - [[How to deploy easy notion blog to Google Cloud Run|How to deploy easy notion blog to Google Cloud Run]]
