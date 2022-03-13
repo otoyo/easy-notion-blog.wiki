@@ -52,3 +52,12 @@ $ git cherry-pick <コミットハッシュ>
 ```sh
 $ git merge root/main
 ```
+
+## 3. 動作確認
+
+変更を取り込んだら動作確認のために依存パッケージを更新してローカルサーバーを起動します。
+
+```sh
+$ yarn install
+$ yarn dev
+```
