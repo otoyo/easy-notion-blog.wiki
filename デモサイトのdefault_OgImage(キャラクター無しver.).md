@@ -9,3 +9,7 @@ easy-notion-blogのイメージ画像を活用したい方がいましたらど�
 ![one-color_gray](https://user-images.githubusercontent.com/24947347/171179514-46dafc98-b4c4-4143-b97c-8242b663763b.png)
 ![one-color_black](https://user-images.githubusercontent.com/24947347/171179527-1174b0e3-1664-4369-a1f0-9f7c427378d9.png)
 
+Footerのeasy-notion-blogの文字を画像に変えるには....  
+https://github.com/otoyo/easy-notion-blog/pull/89  
+こちらに実装したものがあります。
+参考にしていただければ幸いですm(_ _)m
