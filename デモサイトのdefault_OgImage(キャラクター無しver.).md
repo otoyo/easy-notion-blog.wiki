@@ -1,3 +1,7 @@
+カスタマイズされる中で、 
+easy-notion-blogのイメージ画像を活用したい方がいましたらどうぞ。
+
+
 ![default-color](https://user-images.githubusercontent.com/24947347/171179446-3e435fff-c531-4193-b2a5-3c3985734636.png)
 ![retro-color](https://user-images.githubusercontent.com/24947347/171179457-e5dfdf21-bd71-488c-b138-60c6b5cce040.png)
 ![one-color_brown](https://user-images.githubusercontent.com/24947347/171179481-3e286f43-5a33-403e-883f-563cdf93c072.png)
