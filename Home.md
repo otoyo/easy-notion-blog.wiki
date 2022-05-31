@@ -13,7 +13,7 @@
 
 ### イメージ画像の活用
 
-- [[デモサイトのdefault画像|デモサイトのdefault_OgImage(キャラクター無しver.)]]
+- [[少し変えたデモサイトのdefault画像|デモサイトのdefault_OgImage(キャラクター無しver.)]]
 
 ## ソフトウェアエンジニア向け / For Software Engineers
 
