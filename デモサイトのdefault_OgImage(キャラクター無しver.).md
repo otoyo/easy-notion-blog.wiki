@@ -13,3 +13,10 @@ Footerのeasy-notion-blogの文字を画像に変えるには....
 https://github.com/otoyo/easy-notion-blog/pull/89  
 こちらに実装したものがあります。
 参考にしていただければ幸いですm(_ _)m
+
+# サムネに使う場合
+1200px 630pxを背景にして作るとSNSなどでシェアした際に表示されるを途中で切らすことなく投稿できます。
+
+例：
+![単色_灰色_サムネ](https://user-images.githubusercontent.com/24947347/178887826-b4380bba-cd71-4c12-838c-414fda199dbd.jpg)
+
