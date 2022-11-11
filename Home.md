@@ -2,7 +2,7 @@
 
 - [[Page layouts ページレイアウト|Page-layouts-ページレイアウト]]
 - [[Users' blogs ユーザーブログ|Users'-blogs-ユーザーブログ]]
-- [[In case of errors エラーで動かなくなったら|エラーで動かなくなったら-In-case-of-errors]]
+- [[In case of errors エラーで動かなくなったら|In-case-of-errors-エラーで動かなくなったら]]
 
 ## ソフトウェアエンジニアでない人向け / For Non Software Engineers
 
