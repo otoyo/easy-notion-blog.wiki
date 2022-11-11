@@ -1,6 +1,6 @@
 ## 共通 / Common
 
-- [[Page layout|Page layout]]
+- [[ページレイアウト Page layout|Page layout]]
 - [[エラーで動かなくなったら In case of errors|エラーで動かなくなったら-In-case-of-errors]]
 
 ## ソフトウェアエンジニアでない人向け / For Non Software Engineers
