@@ -1,4 +1,10 @@
-## Common 共通
+## Customization カスタマイズ
+
+### Tutorial チュートリアル
+
+1. [[Changing the blog title ブログのタイトルを変更する|Changing-the-blog-title-ブログのタイトルを変更する]]
+
+## Other information
 
 - [[Social buttons and og image シェアボタンとOG画像|Social-buttons-and-og-image-シェアボタンとOG画像]]
 - [[Database properties データベースプロパティ|Database-properties-データベースプロパティ]]
@@ -14,10 +20,6 @@
 
 - [[よくある質問 (ソフトウェアエンジニアでない人向け)|よくある質問 (ソフトウェアエンジニアでない人向け)]]
 - [[easy notion blogの機能追加を自分のリポジトリに取り込む方法|easy notion blogの機能追加を自分のリポジトリに取り込む方法]]
-
-### チュートリアル
-
-1. [[easy notion blogのタイトルを変更する|easy notion blogのタイトルを変更する]]
 
 ## For Software Engineers
 
