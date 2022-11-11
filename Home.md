@@ -4,7 +4,7 @@
 
 1. [[Changing the blog title ブログのタイトルを変更する|Changing-the-blog-title-ブログのタイトルを変更する]]
 
-## Other information
+### Other information
 
 - [[Social buttons and og image シェアボタンとOG画像|Social-buttons-and-og-image-シェアボタンとOG画像]]
 - [[Database properties データベースプロパティ|Database-properties-データベースプロパティ]]
