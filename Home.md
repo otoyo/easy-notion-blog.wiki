@@ -1,8 +1,8 @@
-## 共通 / Common
+## Common / 共通
 
-- [[ページレイアウト Page layout|ページレイアウト-Page-layout]]
+- [[Page layouts ページレイアウト|Page-layouts-ページレイアウト]]
 - [[Users' blogs ユーザーブログ|Users'-blogs-ユーザーブログ]]
-- [[エラーで動かなくなったら In case of errors|エラーで動かなくなったら-In-case-of-errors]]
+- [[In case of errors エラーで動かなくなったら|エラーで動かなくなったら-In-case-of-errors]]
 
 ## ソフトウェアエンジニアでない人向け / For Non Software Engineers
 
