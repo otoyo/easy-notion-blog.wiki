@@ -1,5 +1,5 @@
-ロゴ画像を使い方はご自由にお使いください。  
-you can use the logo images if you want.
+You can use the logo images if you want.  
+ロゴ画像を使い方はご自由にお使いください。
 
 <img src="https://user-images.githubusercontent.com/24947347/171179446-3e435fff-c531-4193-b2a5-3c3985734636.png" width="480">
 
@@ -19,8 +19,8 @@ you can use the logo images if you want.
 
 ## For social media
 
-1200px * 630px にすると SNS などでシェアした際にちょうど良いサイズになります。  
-Social media prefer the size of 1200px * 630px.
+Social media prefer the size of 1200px * 630px.  
+1200px * 630px にすると SNS などでシェアした際にちょうど良いサイズになります。
 
 Example:  
 <img src="https://user-images.githubusercontent.com/24947347/178887826-b4380bba-cd71-4c12-838c-414fda199dbd.jpg" width="480">
