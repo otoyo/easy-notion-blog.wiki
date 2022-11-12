@@ -23,4 +23,4 @@
 
 ## For Software Engineers
 
-- [[How to deploy easy notion blog to Google Cloud Run|How to deploy easy notion blog to Google Cloud Run]]
+- [[Deploying to Google Cloud Run|Deploying-to-Google-Cloud-Run]]
