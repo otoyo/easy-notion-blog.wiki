@@ -3,6 +3,7 @@
 ### Tutorial チュートリアル
 
 1. [[Changing the blog title ブログのタイトルを変更する|Changing-the-blog-title-ブログのタイトルを変更する]]
+2. [[Changing the appearance ブログの見た目を変える|Changing-the-appearance-ブログの見た目を変える]]
 
 ### Other information その他の情報
 
