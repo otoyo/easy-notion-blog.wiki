@@ -1,3 +1,5 @@
+- [TSUJIMOTO MAMORU](https://tsujimotomamoru.com/)
+- [分解ちゃんねる](https://bunkaich.com/)
 - [herohoro ブログ](https://herohoro.com/) (Contributor)
 - [チャベログ](https://chabelog.com/)
 - [techPeck](https://techpeck.net/)
