@@ -1,11 +1,11 @@
-The way to change the appearance is edit the CSS under `src/styles/` directory.  
-ブログの見た目を変えるには `src/styles/` ディレクトリ以下にある CSS ファイルを編集します。
+The way to change the appearance is edit the CSS under `styles/` directory.  
+ブログの見た目を変えるには `styles/` ディレクトリ以下にある CSS ファイルを編集します。
 
 As an example, let's change the font size of the post's title in the post index page.  
 例として、ここでは記事一覧ページの記事タイトルのフォントサイズを変更してみましょう。
 
-Open `src/styles/blog-parts.module.css` in your editor and find `.postTitle a` section.  
-エディタで `ssrc/styles/blog-parts.module.css` を開き `.postTitle a` セクションを探します。
+Open `styles/blog-parts.module.css` in your editor and find `.postTitle a` section.  
+エディタで `styles/blog-parts.module.css` を開き `.postTitle a` セクションを探します。
 
 ```css
 .postTitle a {
@@ -47,8 +47,8 @@ CSS をいろいろ変えてみてカスタマイズを楽しんでください�
 If you want to know about the page layouts, read [[Page layouts|Page-layouts-ページレイアウト]] in this wiki.  
 ページレイアウトについて知りたかったら、wiki 内の [[ページレイアウト|Page-layouts-ページレイアウト]] を参照してください。
 
-`src/styles/blog-parts.module.css` that we edited at this time relates to `src/components/blog-parts.tsx`.  
-今回編集した `src/styles/blog-parts.module.css` は `src/components/blog-parts.tsx` に関連しています。
+`styles/blog-parts.module.css` that we edited at this time relates to `components/blog-parts.tsx`.  
+今回編集した `styles/blog-parts.module.css` は `components/blog-parts.tsx` に関連しています。
 
 Both CSS files and component files have same filename, so you can learn where links to somewhere.  
 CSS ファイルとコンポーネントファイルは同じ名前になっているので、コードを読んでどこがどこに対応しているか学習してみてください。
