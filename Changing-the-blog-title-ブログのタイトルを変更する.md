@@ -5,8 +5,8 @@ Fork easy-notion-blog.git and clone it to your local.
 
 ## Edit the title タイトルを編集する
 
-Open `lib/notion/server-constants.js` in the editor.  
-`lib/notion/server-constants.js` をエディタで開きます。
+Open `app/server-constants.js` in the editor.  
+`app/server-constants.js` をエディタで開きます。
 
 Edit `NEXT_PUBLIC_SITE_TITLE` to your own.  
 `NEXT_PUBLIC_SITE_TITLE` を好きなタイトルに変更します。
