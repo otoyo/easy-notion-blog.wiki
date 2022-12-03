@@ -25,4 +25,4 @@
 
 ## For Software Engineers
 
-- [[Deploying to Google Cloud Run|Deploying-to-Google-Cloud-Run]]
+- [[Deploy to Google Cloud Run|Deploy-to-Google-Cloud-Run]]
