@@ -17,6 +17,7 @@
 - [[Users' blogs ユーザーブログ|Users'-blogs-ユーザーブログ]]
 - [[In case of errors エラーで動かなくなったら|In-case-of-errors-エラーで動かなくなったら]]
 - [[Logo images ロゴ画像|Logo-images-ロゴ画像]]
+- [[Concepts コンセプト|easy-notion-blog's-concept-コンセプト]]
 
 ## ソフトウェアエンジニアでない人向け (Not translated yet)
 
