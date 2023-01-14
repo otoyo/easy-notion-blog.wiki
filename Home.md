@@ -18,6 +18,7 @@
 - [[In case of errors エラーで動かなくなったら|In-case-of-errors-エラーで動かなくなったら]]
 - [[Logo images ロゴ画像|Logo-images-ロゴ画像]]
 - [[Concepts コンセプト|easy-notion-blog's-concept-コンセプト]]
+- [[Knowledge|交流のキッカケ・調べ物ができるナレッジ]]
 
 ## ソフトウェアエンジニアでない人向け (Not translated yet)
 
